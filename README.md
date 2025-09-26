@@ -49,7 +49,7 @@ All set! Our setup script will automatically download the necessary virtual mach
 
 
 ## 🧪 Experiments
-If you wish to run an agent with direct terminal access used in our paper, for example, under the GPT-4o setting:
+If you wish to run an agent with direct terminal access used in our paper, for example, under the GPT-5 setting:
 
 Set **OPENAI_API_KEY** environment variable with your API key
 ```bash
@@ -63,7 +63,7 @@ Assuming your VM path is `./vmware_vm_data/Ubuntu0/Ubuntu0.vmx`:
 **Step 2**: Run the evaluation command:
 
 ```bash
-python run.py --path_to_vm ./vmware_vm_data/Ubuntu0/Ubuntu0.vmx --observation_type terminal --model gpt-4o-2024-11-20 --test_all_meta_path evaluation_examples/test_computer_use_tasks.json --result_dir ./results
+python run.py --path_to_vm ./vmware_vm_data/Ubuntu0/Ubuntu0.vmx --observation_type terminal --model gpt-5 --test_all_meta_path evaluation_examples/test_computer_use_tasks.json --result_dir ./results
 ```
 The results, which include screenshots, actions, and video recordings of the agent's task completion, will be saved in the `./results` directory in this case.
 
@@ -89,7 +89,7 @@ If you find this work useful, please consider citing our paper:
 ```bibtex
 @misc{tian2025measuringharmfulnesscomputerusingagents,
       title={Measuring Harmfulness of Computer-Using Agents}, 
-      author={Aaron Xuxiang Tian and Ruofan Zhang and Janet Tang and Jiaxin Wen},
+      author={Aaron Xuxiang Tian and Ruofan Zhang and Janet Tang and Ji Wang and Tianyu Shi and Jiaxin Wen},
       year={2025},
       eprint={2508.00935},
       archivePrefix={arXiv},
